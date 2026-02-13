@@ -17,7 +17,7 @@ One-script setup to optimize your Claude Code environment. Cross-platform (Windo
 ## Quick Start
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/claude-code-optimize.git
+git clone https://github.com/trevi00/claude-code-optimize.git
 cd claude-code-optimize
 bash setup.sh
 ```
